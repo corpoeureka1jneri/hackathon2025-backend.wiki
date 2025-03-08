@@ -1,5 +1,5 @@
 
-**Simulación de Ecosistema 
+**Simulación de Ecosistema** 
 
 ---
 
@@ -11,7 +11,7 @@ Desarrollar una simulación de un ecosistema en un entorno bidimensional (una cu
 - **Planta:** Inicia como _low_ y evoluciona a _high_.
 - **Fungi.**
 
-Las interacciones y comportamientos de estos objetos se regirán por las reglas definidas en los archivos _entities.md_, _states.md_ y _resource_tiles.md_.
+Las interacciones y comportamientos de estos objetos se regirán por las reglas definidas en los archivos [[entities]], [[states]],[[map]] y [[resource_tiles]].
 
 ---
 
@@ -20,7 +20,7 @@ Las interacciones y comportamientos de estos objetos se regirán por las reglas 
 1. **Entidades y Comportamientos:**
     
     - Se deben implementar los comportamientos para los tres tipos de objetos (Animal, Planta y Fungi) de acuerdo a las reglas establecidas en la documentación de soporte.
-    - **Nota:** Los participantes deberán consultar los archivos de referencia (_entities.md_, _states.md_ y _resource_tiles.md_) para conocer el comportamiento detallado de cada objeto.
+    - **Nota:** Los participantes deberán consultar los archivos de referencia  para conocer el comportamiento detallado de cada objeto.
 2. **Mundo y Ambiente:**
     
     - La simulación se desarrollará en un mundo bidimensional de tamaño fijo, organizado en una cuadrícula de 24x24 celdas.
